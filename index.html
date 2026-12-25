@@ -167,28 +167,52 @@ code {
   outline-offset: 2px;
 }
 
-/* Subtle organic ambient background + fine grain overlay */
+/* Aesthetic ambient background with aurora + fine grain */
 .bg-mesh {
   position: fixed;
   inset: 0;
   pointer-events: none;
   z-index: 0;
   background:
-    radial-gradient(640px 440px at 92% -6%, rgba(242, 111, 238, 0.22), transparent 68%),
-    radial-gradient(520px 420px at -8% 92%, rgba(242, 111, 238, 0.16), transparent 68%);
+    radial-gradient(800px 500px at 85% -10%, rgba(242, 111, 238, 0.32), transparent 65%),
+    radial-gradient(700px 480px at 10% 90%, rgba(196, 48, 192, 0.26), transparent 65%),
+    radial-gradient(600px 400px at 50% 50%, rgba(255, 182, 230, 0.16), transparent 70%);
 }
 [data-theme="dark"] .bg-mesh {
   background:
-    radial-gradient(640px 440px at 92% -6%, rgba(242, 111, 238, 0.14), transparent 68%),
-    radial-gradient(520px 420px at -8% 92%, rgba(196, 48, 192, 0.12), transparent 68%);
+    radial-gradient(800px 500px at 85% -10%, rgba(242, 111, 238, 0.20), transparent 65%),
+    radial-gradient(700px 480px at 10% 90%, rgba(161, 108, 255, 0.18), transparent 65%),
+    radial-gradient(600px 400px at 50% 50%, rgba(242, 111, 238, 0.10), transparent 70%);
+}
+.aurora-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 20% 30%, rgba(242, 111, 238, 0.18), transparent 60%),
+    radial-gradient(ellipse 70% 60% at 80% 70%, rgba(161, 108, 255, 0.15), transparent 60%),
+    radial-gradient(ellipse 90% 40% at 50% 80%, rgba(255, 182, 230, 0.12), transparent 65%);
+  animation: auroraShift 20s ease-in-out infinite;
+}
+[data-theme="dark"] .aurora-bg {
+  background:
+    radial-gradient(ellipse 80% 50% at 20% 30%, rgba(242, 111, 238, 0.20), transparent 60%),
+    radial-gradient(ellipse 70% 60% at 80% 70%, rgba(139, 92, 246, 0.18), transparent 60%),
+    radial-gradient(ellipse 90% 40% at 50% 80%, rgba(196, 48, 192, 0.14), transparent 65%);
+}
+@keyframes auroraShift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(2%, -1%) scale(1.02); }
+  66% { transform: translate(-1%, 2%) scale(0.98); }
 }
 .bg-grain {
   position: fixed;
   inset: 0;
   pointer-events: none;
   z-index: 1;
-  opacity: 0.032;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.8'/%3E%3C/svg%3E");
 }
 
 /* Baby's Breath Petal Snow Canvas */
@@ -1426,7 +1450,8 @@ button.is-pressed {
 body { background: var(--bg); }
 .bg-mesh { opacity: 0.10; }
 .bg-grain { opacity: 0.01; }
-.aurora-bg, .ambient-light, .pointer-glow { display: none !important; }
+.aurora-bg { display: block; }
+.ambient-light, .pointer-glow { display: none !important; }
 
 /* =========================================================================
    KOMPONEN DASAR: datar, hangat, dan ringan
