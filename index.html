@@ -1669,7 +1669,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
 .flappy-pipe-bottom { top: auto; bottom: 0; height: 28%; }
 .game-thumb-dino { background: linear-gradient(#f8f6ef 0 78%, #d7d2c6 78%); }
 .game-thumb-dino::before { content: ''; position: absolute; left: 17%; bottom: 20%; width: 43px; height: 52px; background: #4c4b46; border-radius: 12px 12px 3px 3px; box-shadow: 17px -22px 0 -11px #4c4b46, 2px 45px 0 -15px #4c4b46, 29px 45px 0 -15px #4c4b46; }
-.game-thumb-dino::after { content: 'â€¢â€¢â€¢'; position: absolute; right: 12%; top: 26%; color: #aaa59b; letter-spacing: 10px; font-weight: 800; }
+.game-thumb-dino::after { content: '•••'; position: absolute; right: 12%; top: 26%; color: #aaa59b; letter-spacing: 10px; font-weight: 800; }
 .game-tile-body { padding: 14px 16px 16px; }
 .game-tile-body h2 { margin: 0 0 4px; font-size: 18px; }
 .game-tile-body p { margin: 0; color: var(--ink-muted); font-size: 13px; line-height: 1.45; }
@@ -3325,7 +3325,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
   }
 
   function amountPrefix(t) {
-    return t === 'income' ? '+' : t === 'expense' ? '-' : 'â€¢';
+    return t === 'income' ? '+' : t === 'expense' ? '-' : '•';
   }
 
   function showToast(msg) {
@@ -5037,5 +5037,6 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
   </script>
 </body>
 </html>
+
 
 
