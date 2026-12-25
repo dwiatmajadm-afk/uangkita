@@ -1663,7 +1663,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
 .game-thumb-2048 span:nth-child(4), .game-thumb-2048 span:nth-child(14) { background: #ffd166; color: #3a1c00; }
 .game-thumb-flappy { background: linear-gradient(#8bdcff 0 58%, #8dd36b 58%); }
 .game-thumb-flappy::before { content: ''; position: absolute; inset: 58% 0 0; background: repeating-linear-gradient(135deg, #6fbd4c 0 12px, #87d45c 12px 24px); }
-.game-thumb-flappy::after { content: 'ðŸ¦'; position: absolute; left: 35%; top: 34%; font-size: 42px; transform: rotate(-8deg); }
+.game-thumb-flappy::after { content: '🐦'; position: absolute; left: 35%; top: 34%; font-size: 42px; transform: rotate(-8deg); }
 .flappy-cloud { position: absolute; width: 62px; height: 18px; border-radius: 20px; background: rgba(255,255,255,.78); top: 20%; left: 14%; box-shadow: 35px 7px 0 -2px rgba(255,255,255,.7); }
 .flappy-pipe { position: absolute; top: 0; right: 22%; width: 28px; height: 48%; background: #65bb55; border: 3px solid #397c3c; box-shadow: 0 5px 0 #8bdd61; }
 .flappy-pipe-bottom { top: auto; bottom: 0; height: 28%; }
@@ -2469,10 +2469,10 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
                 <label class="field field-half">
                   <span>Kategori</span>
                   <select id="memoryCategory">
-                    <option value="milestone">ðŸ† Milestone</option>
+                    <option value="milestone">🏆 Milestone</option>
                     <option value="liburan">✨ Liburan</option>
-                    <option value="makan">ðŸ½ï¸ Makan Bersama</option>
-                    <option value="belanja">ðŸ›’ Belanja Besar</option>
+                    <option value="makan">🍽️ Makan Bersama</option>
+                    <option value="belanja">🛒 Belanja Besar</option>
                     <option value="lainnya">📌 Lainnya</option>
                   </select>
                 </label>
@@ -2481,7 +2481,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
               <p id="memoryError" class="form-error" aria-live="polite"></p>
               <div class="form-actions">
                 <button type="button" class="btn btn-ghost" id="cancelFormBtn" data-album-action="close-form">Batal</button>
-                <button type="submit" class="btn btn-primary" id="submitMemoryBtn" data-album-action="submit-form">ðŸ’¾ Simpan Kenangan</button>
+                <button type="submit" class="btn btn-primary" id="submitMemoryBtn" data-album-action="submit-form">💾 Simpan Kenangan</button>
               </div>
             </form>
           </div>
@@ -2587,7 +2587,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
           </div>
           <div id="flappyStage" class="game-stage hidden card panel">
             <div class="game-topbar"><div><h2>Flappy Bird</h2><p class="muted">Klik, tekan spasi, atau sentuh layar untuk terbang.</p></div><button type="button" class="btn btn-soft" id="flappyRestart">Mulai Ulang</button></div>
-            <div id="flappyBoard" class="arcade-stage flappy-stage" tabindex="0" aria-label="Permainan Flappy Bird"><strong id="flappyScore" class="arcade-score">0</strong><span id="flappyBird" class="arcade-character">ðŸ¦</span><span class="arcade-pipe" aria-hidden="true"></span><span class="arcade-pipe bottom" aria-hidden="true"></span><span class="arcade-message" id="flappyMessage">Klik untuk mulai<span>Hindari pipa</span></span></div>
+            <div id="flappyBoard" class="arcade-stage flappy-stage" tabindex="0" aria-label="Permainan Flappy Bird"><strong id="flappyScore" class="arcade-score">0</strong><span id="flappyBird" class="arcade-character">🐦</span><span class="arcade-pipe" aria-hidden="true"></span><span class="arcade-pipe bottom" aria-hidden="true"></span><span class="arcade-message" id="flappyMessage">Klik untuk mulai<span>Hindari pipa</span></span></div>
           </div>
           <div id="dinoStage" class="game-stage hidden card panel">
             <div class="game-topbar"><div><h2>Dino Jump</h2><p class="muted">Tekan spasi, panah atas, atau sentuh layar untuk melompat.</p></div><button type="button" class="btn btn-soft" id="dinoRestart">Mulai Ulang</button></div>
@@ -2645,8 +2645,8 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
   <div id="welcomeModal" class="welcome-modal hidden" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
     <div class="welcome-card">
       <button type="button" id="welcomeClose" class="welcome-close" aria-label="Tutup">&times;</button>
-      <div class="welcome-heart">ðŸ’–</div>
-      <h2 id="welcomeTitle">Halo Sayang, Selamat Datang yaaa ðŸ’–</h2>
+      <div class="welcome-heart">💖</div>
+      <h2 id="welcomeTitle">Halo Sayang, Selamat Datang yaaa 💖</h2>
       <button type="button" class="btn btn-primary" id="welcomeCloseButton">Close</button>
     </div>
   </div>
@@ -3428,7 +3428,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
     _memoryEditId = '';
     document.getElementById('memoryEditId').value = '';
     document.getElementById('memoryFormTitle').textContent = 'Tambah Kenangan Baru';
-    document.getElementById('submitMemoryBtn').textContent = 'ðŸ’¾ Simpan Kenangan';
+    document.getElementById('submitMemoryBtn').textContent = '💾 Simpan Kenangan';
     document.getElementById('memoryPreview').innerHTML = '';
     document.getElementById('memoryPreviewActions').classList.add('hidden');
     document.getElementById('memoryFileStatus').textContent = 'Foto siap dipakai';
@@ -3468,10 +3468,10 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
     grid.innerHTML = _albumItems.map((item, index) => `
       <div class="photo-card album-feed-card" data-album-index="${index}" tabindex="0" role="button" aria-label="${escapeHtml(item.title)}">
         <img src="${escapeHtml(item.src)}" alt="${escapeHtml(item.title)}" loading="lazy">
-        ${item.caption ? '<span class="photo-caption-badge">ðŸ’¬</span>' : ''}
+        ${item.caption ? '<span class="photo-caption-badge">💬</span>' : ''}
         <div class="photo-card-actions">
           <button type="button" class="photo-card-action-btn" data-edit-memory="${escapeHtml(item.id)}" title="Edit foto">✓ï¸</button>
-          <button type="button" class="photo-card-action-btn delete" data-delete-memory="${escapeHtml(item.id)}" title="Hapus kenangan">ðŸ—‘ï¸</button>
+          <button type="button" class="photo-card-action-btn delete" data-delete-memory="${escapeHtml(item.id)}" title="Hapus kenangan">📸</button>
         </div>
         <div class="album-feed-caption"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.caption || `${formatDate(item.date)} Â· ${item.categoryLabel || ''}`)}</span></div>
       </div>`).join('');
@@ -3520,7 +3520,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
     _memoryEditId = id;
     document.getElementById('memoryEditId').value = id;
     document.getElementById('memoryFormTitle').textContent = 'Edit Kenangan';
-    document.getElementById('submitMemoryBtn').textContent = 'ðŸ’¾ Update Kenangan';
+    document.getElementById('submitMemoryBtn').textContent = '💾 Update Kenangan';
     document.getElementById('memoryTitle').value = memory.title || '';
     document.getElementById('memoryCaption').value = memory.caption || '';
     document.getElementById('memoryDate').value = memory.date || todayISO();
