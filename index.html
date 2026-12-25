@@ -2387,7 +2387,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
               <label class="field"><span>Tanggal</span><input type="date" id="tripDate" required></label>
               <label class="field"><span>Tujuan</span><input type="text" id="tripDestination" placeholder="contoh: Bandung" required></label>
               <label class="field trip-wide"><span>Reminder</span><input type="text" id="tripReminder" placeholder="contoh: Berangkat pagi dan bawa jaket"></label>
-              <button type="submit" class="btn btn-primary">ï¼‹ Simpan Jadwal</button>
+              <button type="submit" class="btn btn-primary">＋ Simpan Jadwal</button>
             </form>
             <p id="tripError" class="form-error" aria-live="polite"></p>
             <div id="tripList" class="trip-list"></div>
@@ -2412,7 +2412,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
             </div>
             <div style="display:flex;gap:var(--space-xs);flex-wrap:wrap;align-items:center;">
               <button type="button" class="btn btn-primary btn-add-mem" id="addMemoryBtn" data-album-action="toggle-form" title="Tambah kenangan baru">
-                <span class="btn-icon">ï¼‹</span> Tambah Kenangan
+                <span class="btn-icon">＋</span> Tambah Kenangan
               </button>
               <button type="button" class="btn btn-soft btn-upload-tx" id="uploadTxBtn" data-album-action="goto-tx" data-goto="transactions" title="Upload kuitansi di halaman Catatan">
                 <span class="btn-icon">📎</span> Upload Kuitansi
@@ -2471,7 +2471,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
                   <select id="memoryCategory">
                     <option value="milestone">🏆 Milestone</option>
                     <option value="liburan">✨ Liburan</option>
-                    <option value="makan">🍽️ Makan Bersama</option>
+                    <option value="makan">🍽️ Makan Bersama</option>
                     <option value="belanja">🛒 Belanja Besar</option>
                     <option value="lainnya">📌 Lainnya</option>
                   </select>
@@ -3470,8 +3470,8 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
         <img src="${escapeHtml(item.src)}" alt="${escapeHtml(item.title)}" loading="lazy">
         ${item.caption ? '<span class="photo-caption-badge">💬</span>' : ''}
         <div class="photo-card-actions">
-          <button type="button" class="photo-card-action-btn" data-edit-memory="${escapeHtml(item.id)}" title="Edit foto">✓ï¸</button>
-          <button type="button" class="photo-card-action-btn delete" data-delete-memory="${escapeHtml(item.id)}" title="Hapus kenangan">📸</button>
+          <button type="button" class="photo-card-action-btn" data-edit-memory="${escapeHtml(item.id)}" title="Edit foto">✏️</button>
+          <button type="button" class="photo-card-action-btn delete" data-delete-memory="${escapeHtml(item.id)}" title="Hapus kenangan">📸</button>
         </div>
         <div class="album-feed-caption"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.caption || `${formatDate(item.date)} Â· ${item.categoryLabel || ''}`)}</span></div>
       </div>`).join('');
