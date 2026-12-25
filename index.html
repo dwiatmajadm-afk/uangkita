@@ -1675,7 +1675,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
 .game-tile-body p { margin: 0; color: var(--ink-muted); font-size: 13px; line-height: 1.45; }
 .game-external-tile { grid-column: span 1; }
 .game-thumb-external { background: linear-gradient(145deg, #2b1634, #f26fee); color: #fff; font-size: 52px; }
-.game-thumb-external::after { content: 'â–¶'; opacity: .9; text-shadow: 0 4px 14px rgba(0,0,0,.25); }
+.game-thumb-external::after { content: '▸'; opacity: .9; text-shadow: 0 4px 14px rgba(0,0,0,.25); }
 .frame-wrapper { max-width: 100%; padding: 0 8px; box-sizing: border-box; }\n.external-game-frame { width: 100%; height: min(72vh, 720px); min-height: 520px; border: 0; border-radius: 16px; background: #120b17; }\n\n.game-stage { margin-top: 18px; }
 .game-stage.hidden { display: none; }
 .external-game-frame { width: 100%; height: min(72vh, 720px); min-height: 520px; border: 0; border-radius: 16px; background: #120b17; }
@@ -1844,7 +1844,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
         </div>
       </div>
 
-      <div id="modeBadgeAuth" class="mode-pill mode-local">Memeriksa mode penyimpananâ€¦</div>
+      <div id="modeBadgeAuth" class="mode-pill mode-local">Memeriksa mode penyimpanan…</div>
 
       <div class="auth-tabs" role="tablist">
         <button type="button" class="auth-tab active" data-tab="login" id="tabLogin" role="tab" aria-selected="true">Masuk</button>
@@ -2167,7 +2167,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
             <div class="panel-head">
               <h2>Daftar catatan</h2>
               <div class="filter-row">
-                <input type="search" id="txSearch" class="input-inline" placeholder="Cari kategori atau catatanâ€¦">
+                <input type="search" id="txSearch" class="input-inline" placeholder="Cari kategori atau catatan…">
                 <select id="txFilter" class="select-inline">
                   <option value="all">Semua jenis</option>
                   <option value="income">Pemasukan</option>
@@ -2470,7 +2470,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
                   <span>Kategori</span>
                   <select id="memoryCategory">
                     <option value="milestone">ðŸ† Milestone</option>
-                    <option value="liburan">âœˆï¸ Liburan</option>
+                    <option value="liburan">✨ Liburan</option>
                     <option value="makan">ðŸ½ï¸ Makan Bersama</option>
                     <option value="belanja">ðŸ›’ Belanja Besar</option>
                     <option value="lainnya">ðŸ“Œ Lainnya</option>
@@ -2565,10 +2565,10 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
                 </div>
               </div>
               <div class="touch-pad" aria-label="Kontrol geser sentuh">
-                <span></span><button type="button" class="btn btn-ghost" data-game-dir="up" aria-label="Geser ke atas">â†‘</button><span></span>
-                <button type="button" class="btn btn-ghost" data-game-dir="left" aria-label="Geser ke kiri">â†</button>
-                <button type="button" class="btn btn-ghost" data-game-dir="down" aria-label="Geser ke bawah">â†“</button>
-                <button type="button" class="btn btn-ghost" data-game-dir="right" aria-label="Geser ke kanan">â†’</button>
+                <span></span><button type="button" class="btn btn-ghost" data-game-dir="up" aria-label="Geser ke atas">↑</button><span></span>
+                <button type="button" class="btn btn-ghost" data-game-dir="left" aria-label="Geser ke kiri">←</button>
+                <button type="button" class="btn btn-ghost" data-game-dir="down" aria-label="Geser ke bawah">↓</button>
+                <button type="button" class="btn btn-ghost" data-game-dir="right" aria-label="Geser ke kanan">→</button>
               </div>
             </div>
             <div class="card panel game-help reveal-item">
@@ -2593,9 +2593,9 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
             <div class="game-topbar"><div><h2>Dino Jump</h2><p class="muted">Tekan spasi, panah atas, atau sentuh layar untuk melompat.</p></div><button type="button" class="btn btn-soft" id="dinoRestart">Mulai Ulang</button></div>
             <div id="dinoBoard" class="arcade-stage dino-stage" tabindex="0" aria-label="Permainan dinosaurus loncat"><strong id="dinoScore" class="arcade-score">0</strong><span id="dinoCharacter" class="dino-character">ðŸ¦–</span><span id="dinoObstacle" class="dino-obstacle">ðŸŒµ</span><span class="arcade-message" id="dinoMessage">Klik untuk mulai<span>Lompat melewati kaktus</span></span></div>
           </div>
-          <div id="externalDarkStage" class="game-stage hidden card panel"><div class="panel-head"><h2>Kegelapan Bangkit</h2><button type="button" class="btn btn-soft" data-game-back>â† Kembali ke daftar</button></div><iframe class="external-game-frame" src="about:blank" data-game-src="https://vibecodingtry.github.io/kegelapan-bangkit/" title="Kegelapan Bangkit"></iframe></div>
-          <div id="externalFruitStage" class="game-stage hidden card panel"><div class="panel-head"><h2>Gabung Buah</h2><button type="button" class="btn btn-soft" data-game-back>â† Kembali ke daftar</button></div><iframe class="external-game-frame" src="about:blank" data-game-src="https://vibecodingtry.github.io/gabung-buah/" title="Gabung Buah"></iframe></div>
-          <div id="externalHelixStage" class="game-stage hidden card panel"><div class="panel-head"><h2>Menara Helix</h2><button type="button" class="btn btn-soft" data-game-back>â† Kembali ke daftar</button></div><iframe class="external-game-frame" src="about:blank" data-game-src="https://vibecodingtry.github.io/menara-helix/" title="Menara Helix"></iframe></div>
+          <div id="externalDarkStage" class="game-stage hidden card panel"><div class="panel-head"><h2>Kegelapan Bangkit</h2><button type="button" class="btn btn-soft" data-game-back>← Kembali ke daftar</button></div><iframe class="external-game-frame" src="about:blank" data-game-src="https://vibecodingtry.github.io/kegelapan-bangkit/" title="Kegelapan Bangkit"></iframe></div>
+          <div id="externalFruitStage" class="game-stage hidden card panel"><div class="panel-head"><h2>Gabung Buah</h2><button type="button" class="btn btn-soft" data-game-back>← Kembali ke daftar</button></div><iframe class="external-game-frame" src="about:blank" data-game-src="https://vibecodingtry.github.io/gabung-buah/" title="Gabung Buah"></iframe></div>
+          <div id="externalHelixStage" class="game-stage hidden card panel"><div class="panel-head"><h2>Menara Helix</h2><button type="button" class="btn btn-soft" data-game-back>← Kembali ke daftar</button></div><iframe class="external-game-frame" src="about:blank" data-game-src="https://vibecodingtry.github.io/menara-helix/" title="Menara Helix"></iframe></div>
         </section>
       </main>
     </div>
@@ -2609,7 +2609,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
           <p class="music-title">Musik Latar</p>
           <p id="musicNowPlaying" class="music-sub">Pink Lo-Fi Breeze (Bawaan)</p>
         </div>
-        <button type="button" id="musicCloseBtn" class="music-close" title="Tutup">Ã—</button>
+        <button type="button" id="musicCloseBtn" class="music-close" title="Tutup">×</button>
       </div>
       <div class="music-controls">
         <button type="button" id="musicPlayBtn" class="btn btn-primary music-play-btn">Putar</button>
@@ -3461,7 +3461,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
     }));
     if (count) count.textContent = `${_albumItems.length} foto`;
     if (!_albumItems.length) {
-      grid.innerHTML = '<div class="album-empty"><p>Belum ada kenangan tersimpan.</p><small>Klik â€œTambah Kenanganâ€ untuk memilih foto dari perangkat.</small></div>';
+      grid.innerHTML = '<div class="album-empty"><p>Belum ada kenangan tersimpan.</p><small>Klik "Tambah Kenangan" untuk memilih foto dari perangkat.</small></div>';
       clearAlbumFrame();
       return;
     }
@@ -3470,7 +3470,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
         <img src="${escapeHtml(item.src)}" alt="${escapeHtml(item.title)}" loading="lazy">
         ${item.caption ? '<span class="photo-caption-badge">ðŸ’¬</span>' : ''}
         <div class="photo-card-actions">
-          <button type="button" class="photo-card-action-btn" data-edit-memory="${escapeHtml(item.id)}" title="Edit foto">âœï¸</button>
+          <button type="button" class="photo-card-action-btn" data-edit-memory="${escapeHtml(item.id)}" title="Edit foto">✓ï¸</button>
           <button type="button" class="photo-card-action-btn delete" data-delete-memory="${escapeHtml(item.id)}" title="Hapus kenangan">ðŸ—‘ï¸</button>
         </div>
         <div class="album-feed-caption"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.caption || `${formatDate(item.date)} Â· ${item.categoryLabel || ''}`)}</span></div>
@@ -3634,7 +3634,7 @@ body, .card, .panel, .hero-card, .auth-card, .topbar, .sidebar {
   function showTripReminder(trip) {
     document.querySelector('.reminder-popup')?.remove();
     const popup = document.createElement('aside'); popup.className = 'reminder-popup';
-    popup.innerHTML = `<h3>âœ¨ Waktunya jalan-jalan?</h3><p><strong>${escapeHtml(trip.destination)}</strong> pada ${formatDate(trip.date)}.<br>${escapeHtml(trip.reminder || 'Siapkan mood terbaikmu.')}</p><div class="reminder-popup-actions"><button type="button" class="btn btn-primary" data-reminder-go>GAS!</button><button type="button" class="btn btn-soft" data-reminder-later>NANTI DULU..</button></div>`;
+    popup.innerHTML = `<h3>✨ Waktunya jalan-jalan?</h3><p><strong>${escapeHtml(trip.destination)}</strong> pada ${formatDate(trip.date)}.<br>${escapeHtml(trip.reminder || 'Siapkan mood terbaikmu.')}</p><div class="reminder-popup-actions"><button type="button" class="btn btn-primary" data-reminder-go>GAS!</button><button type="button" class="btn btn-soft" data-reminder-later>NANTI DULU..</button></div>`;
     document.body.appendChild(popup);
     popup.querySelector('[data-reminder-go]').addEventListener('click', () => { popup.remove(); showToast('Gas! Jadwal jalan-jalan siap.'); });
     popup.querySelector('[data-reminder-later]').addEventListener('click', () => popup.remove());
